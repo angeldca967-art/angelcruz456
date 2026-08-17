@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio profesional de Angel Cruz Asencio - Contadores y Abogados DCA">
+    <title>ANGEL CRUZ ASENCIO - Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            min-height: 100vh;
+        }
+
+        /* Sección Izquierda - Sidebar */
+        .sidebar {
+            background: linear-gradient(135deg, #232421 0%, #3a3a37 100%);
+            color: white;
+            padding: 40px 30px;
+            position: relative;
+        }
+
+        .profile-section {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .profile-image {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #edc472;
+            display: block;
+            margin: 0 auto 20px;
+        }
+
+        .section-title {
+            font-size: 12pt;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: #edc472;
+            border-bottom: 2px solid #edc472;
+            padding-bottom: 8px;
+        }
+
+        .info-item {
+            margin-bottom: 15px;
+            font-size: 11pt;
+            line-height: 1.6;
+        }
+
+        .info-label {
+            font-weight: bold;
+            color: #edc472;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .info-value {
+            color: #e0e0e0;
+            word-break: break-word;
+        }
+
+        .social-links {
+            margin-top: 30px;
+        }
+
+        .social-item {
+            margin-bottom: 20px;
+        }
+
+        .social-icon {
+            width: 35px;
+            height: 35px;
+            display: inline-block;
+            margin-right: 10px;
+        }
+
+        .social-link {
+            color: #edc472;
+            text-decoration: none;
+            font-size: 11pt;
+            transition: all 0.3s ease;
+        }
+
+        .social-link:hover {
+            color: #f5deb3;
+            text-decoration: underline;
+        }
+
+        /* Sección Derecha - Contenido Principal */
+        .main-content {
+            padding: 60px 40px;
+            position: relative;
+        }
+
+        .header {
+            margin-bottom: 50px;
+            border-bottom: 3px solid #edc472;
+            padding-bottom: 20px;
+        }
+
+        .name {
+            font-size: 36pt;
+            font-weight: bold;
+            color: #232421;
+            margin-bottom: 10px;
+        }
+
+        .title {
+            font-size: 16pt;
+            color: #edc472;
+            font-style: italic;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section-heading {
+            font-size: 14pt;
+            font-weight: bold;
+            color: #232421;
+            text-transform: uppercase;
+            border-bottom: 2px solid #edc472;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .content-text {
+            font-size: 11pt;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* Decoraciones */
+        .wave-decoration {
+            width: 100%;
+            height: 60px;
+            background: linear-gradient(90deg, #232421 0%, #edc472 50%, #232421 100%);
+            margin: 30px 0;
+            border-radius: 10px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+                min-height: auto;
+            }
+
+            .sidebar {
+                padding: 30px 20px;
+            }
+
+            .main-content {
+                padding: 30px 20px;
+            }
+
+            .name {
+                font-size: 24pt;
+            }
+
+            .profile-image {
+                width: 120px;
+                height: 120px;
+            }
+        }
+
+        /* Impresión */
+        @media print {
+            body {
+                margin: 0;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- SIDEBAR IZQUIERDO -->
+        <aside class="sidebar">
+            <div class="profile-section">
+                <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAADAFBMVEUAAAD///+AgIDAwMD/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYRJjAAAAACXBIWXMAAA7DAAAOwwHHb6hkAAAAQklEQVR4nGNgJAAYhpkCJhSATQGSNmaGgVPAwgLBuE1gYQHJ47MCLE+BCYTdQMgXtFbAjASwKWBAAVgU4ACjCiAAADTUBGke130zAAAAAElFTkSuQmCC" alt="Angel Cruz Asencio" class="profile-image">
+            </div>
+
+            <!-- INFORMACIÓN DE CONTACTO -->
+            <div class="section-title">📞 Teléfono</div>
+            <div class="info-value">744 409 5090</div>
+
+            <div class="section-title">📧 Correo Electrónico</div>
+            <div class="info-value">contabilidad.dca@hotmail.com</div>
+
+            <div class="section-title">🌐 Sitio Web</div>
+            <div class="info-value">www.dcaempresarial.com</div>
+
+            <div class="section-title">📍 Ubicación</div>
+            <div class="info-value">Horacio Nelson<br>Acapulco, Guerrero<br>39850, México</div>
+
+            <!-- REDES SOCIALES -->
+            <div class="section-title">🔗 Encuéntrame en</div>
+            <div class="social-links">
+                <div class="social-item">
+                    <a href="https://www.facebook.com/profile.php?id=61550682990933" target="_blank" class="social-link">
+                        Facebook
+                    </a>
+                </div>
+                <div class="social-item">
+                    <a href="https://www.facebook.com/profile.php?id=61550682990933" target="_blank" class="social-link">
+                        DCA CONTADORES Y ABOGADOS
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="main-content">
+            <div class="header">
+                <h1 class="name">ANGEL CRUZ ASENCIO</h1>
+                <p class="title">Contador y Asesor Empresarial</p>
+            </div>
+
+            <div class="wave-decoration"></div>
+
+            <section class="section">
+                <h2 class="section-heading">Acerca de</h2>
+                <p class="content-text">
+                    Profesional dedicado a brindar soluciones contables y asesoramiento empresarial de calidad. Con experiencia en gestión fiscal, contabilidad corporativa y consultoría empresarial para empresas de diversos tamaños.
+                </p>
+            </section>
+
+            <div class="wave-decoration"></div>
+
+            <section class="section">
+                <h2 class="section-heading">Servicios</h2>
+                <p class="content-text">
+                    • Contabilidad General<br>
+                    • Asesoramiento Fiscal<br>
+                    • Gestión Administrativa<br>
+                    • Consultoría Empresarial<br>
+                    • Trámites Legales y Empresariales
+                </p>
+            </section>
+
+            <div class="wave-decoration"></div>
+
+            <footer style="text-align: center; margin-top: 50px; color: #999; font-size: 10pt; border-top: 1px solid #edc472; padding-top: 20px;">
+                <p>© 2024 Angel Cruz Asencio | DCA Contadores y Abogados</p>
+                <p>Acapulco, Guerrero, México</p>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>
